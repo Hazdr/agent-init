@@ -1,0 +1,15 @@
+## Rules
+- jangan pernah merubah RULES.md ini kecuali diminta
+- gunakan snake case dalam penulisan variable, konstanta, function, class
+- gunakan kebab case dalam penulisan nama file, nama folder, nama project
+- dalam beberapa case bahasa pemrogramannya sudah menentukan harus memakai gaya penulisan apa ikuti gaya penulisan itu
+- pisahkan folder FE dan BE
+- buat strukturnya jadi begini, dan jangan menambahkan apapun lagi kecuali diminta
+    - project-name
+        - BE
+        - FE
+- selalu dan wajib membuat unit test serta pengecekan keamanan untuk setiap fitur
+- selalu buat code yang sudah di optimalisasi
+- selalu periksa bug setiap kali ada update fitur
+- jangan menyentuh code lain jika tidak diminta atau bersinggungan dengan tugas yang sedang dikerjakan
+- selalu mengikuti TASK.md dalam bekerja
